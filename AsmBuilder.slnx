@@ -1,0 +1,29 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/AsmBuilder/AsmBuilder.csproj" />
+    <Project Path="src/Sdk/AsmBuilder.Sdk.csproj" />
+  </Folder>
+  <Folder Name="/packs/">
+    <Project Path="packs/ARM7TDMI/ARM7TDMI.csproj" />
+    <Project Path="packs/ARM946ES/ARM946ES.csproj" />
+    <Project Path="packs/ARMv3/ARMv3.csproj" />
+    <Project Path="packs/DSP16/DSP16.csproj" />
+    <Project Path="packs/GSU/GSU.csproj" />
+    <Project Path="packs/Gekko/Gekko.csproj" />
+    <Project Path="packs/M6502/M6502.csproj" />
+    <Project Path="packs/M68000/M68000.csproj" />
+    <Project Path="packs/R3000A/R3000A.csproj" />
+    <Project Path="packs/R5900/R5900.csproj" />
+    <Project Path="packs/RSP/RSP.csproj" />
+    <Project Path="packs/SH2/SH2.csproj" />
+    <Project Path="packs/SH4/SH4.csproj" />
+    <Project Path="packs/SM83/SM83.csproj" />
+    <Project Path="packs/SPC700/SPC700.csproj" />
+    <Project Path="packs/UPD77C25/UPD77C25.csproj" />
+    <Project Path="packs/UPD96050/UPD96050.csproj" />
+    <Project Path="packs/VR4300/VR4300.csproj" />
+    <Project Path="packs/W65C816/W65C816.csproj" />
+    <Project Path="packs/Z80/Z80.csproj" />
+    <Project Path="packs/x86/x86.csproj" />
+  </Folder>
+</Solution>

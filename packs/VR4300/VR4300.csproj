@@ -1,0 +1,5 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <Compile Include="..\Shared\Mips*.cs" LinkBase="Shared" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <RootNamespace>AsmBuilder</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Sdk\AsmBuilder.Sdk.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <InternalsVisibleTo Include="Disassembly" />
+    <EmbeddedResource Include="SelfUnpack.cds" LogicalName="SelfUnpack.cds" />
+  </ItemGroup>
+</Project>

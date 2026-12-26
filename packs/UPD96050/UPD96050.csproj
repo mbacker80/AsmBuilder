@@ -1,0 +1,6 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <Compile Include="..\Shared\Upd.cs" LinkBase="Shared" />
+    <Compile Include="..\Shared\RamFrames.cs" LinkBase="Shared" />
+  </ItemGroup>
+</Project>

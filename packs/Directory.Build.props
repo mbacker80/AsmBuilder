@@ -1,0 +1,15 @@
+<Project>
+  <Import Project="..\Directory.Build.props" />
+  <PropertyGroup>
+    <!-- One DLL per pack, in the packs folder beside AsmBuilder.exe. -->
+    <OutputPath>$(MSBuildThisFileDirectory)..\bin\$(Configuration)\packs\</OutputPath>
+    <RootNamespace>AsmBuilder.Packs</RootNamespace>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <GenerateDependencyFile>false</GenerateDependencyFile>
+    <DebugType>none</DebugType>
+    <NoWarn>$(NoWarn);CS8632;CS0649;CS0169;CS0414;CS0675</NoWarn>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="$(MSBuildThisFileDirectory)..\src\Sdk\AsmBuilder.Sdk.csproj" Private="false" />
+  </ItemGroup>
+</Project>
